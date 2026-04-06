@@ -2,6 +2,7 @@
   "expo": {
     "name": "lapak-kopi",
     "slug": "lapak-kopi",
+    "scheme": "lapakkopi",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -25,6 +26,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
